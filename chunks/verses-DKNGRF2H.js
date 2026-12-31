@@ -1,0 +1,1 @@
+import{g as a,h as b,i as c,j as d,k as e,l as f}from"./chunk-DTRGSZZK.js";import"./chunk-LD2YXBR5.js";import"./chunk-QHDNOTBI.js";export{d as PLACES,a as allVerses,f as bindVerses,c as loadVerses,b as setVerses,e as verseCard};

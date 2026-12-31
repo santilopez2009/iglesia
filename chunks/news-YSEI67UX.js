@@ -1,0 +1,1 @@
+import{a,b,c}from"./chunk-T3K3LXSZ.js";import"./chunk-I3PO6TIP.js";import"./chunk-XEQC62Q4.js";import"./chunk-DTRGSZZK.js";import"./chunk-LD2YXBR5.js";import"./chunk-QHDNOTBI.js";export{c as newsDialog,a as newsList,b as render};
