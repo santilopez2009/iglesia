@@ -14,4 +14,5 @@ jobs:
           KEY: ${{ vars.SUPABASE_ANON_KEY }}
         run: |
           if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Faltan variables"; exit 0; fi
-          curl -sS "$URL/rest/v1/verses?select=id&limit=1" -H "apikey: $KEY" -o /dev/null -w "Respuesta: %{http_code}\n"
+             curl -sS "$URL/auth/v1/health" -H "apikey: $KEY" -o /dev/null -w "Auth: %{http_code}\n"
+          curl -sS "$URL/rest/v1/verses?select=id&limit=1" -H "apikey: $KEY" -w "\nDatos: %{http_code}\n"
